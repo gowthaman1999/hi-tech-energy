@@ -310,3 +310,49 @@ h6 {
     padding: 150px 10px;
   }
 }
+
+/* Position Collect.chat widget on the bottom-left to avoid overlapping right-side FloatingActions */
+#chat-bot-launcher-container {
+  left: 20px !important;
+  right: auto !important;
+  flex-direction: row-reverse !important;
+}
+
+#chat-bot-launcher-container #chat-bot-launcher-close {
+  right: -30px !important;
+  left: auto !important;
+}
+
+#chat-bot-launcher-container #chat-bot-avatar-text:before {
+  left: -15px !important;
+  right: auto !important;
+  border-color: transparent #fff transparent transparent !important;
+}
+
+#chat-bot-frame-container {
+  left: 20px !important;
+  right: auto !important;
+}
+
+#chat-bot-message-container {
+  left: 20px !important;
+  right: auto !important;
+  margin-left: -5px !important;
+  margin-right: 0 !important;
+}
+
+#chat-bot-message-container #chat-bot-message-close {
+  left: 5px !important;
+  right: auto !important;
+}
+
+#chat-bot-message-container .chat-bot-button-wrapper {
+  text-align: left !important;
+}
+
+@media only screen and (max-device-width: 667px),
+  screen and (max-width: 450px) {
+  #chat-bot-frame-container.chat-bot-frame-container-active {
+    left: 0 !important;
+  }
+}

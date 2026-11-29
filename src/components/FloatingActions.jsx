@@ -49,7 +49,7 @@ export default function FloatingActions() {
     {
       id: 'instagram',
       name: 'Instagram',
-      url: COMPANY_INFO.socialLinks?.instagram || "https://www.instagram.com/hitechnrgy/",
+      url: COMPANY_INFO.socialLinks?.instagram || "https://www.instagram.com/gas_line_system/",
       bgClass: 'bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888]',
       hoverShadow: 'hover:shadow-[#dc2743]/50',
       icon: (

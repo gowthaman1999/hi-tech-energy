@@ -12,63 +12,6 @@ import CustomersSlider from '../components/CustomersSlider';
 
 const LocationsWeServe = React.lazy(() => import('../components/LocationsWeServe'));
 
-const HOME_SCHEMA = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'LocalBusiness',
-      '@id': 'https://www.hitechenergy.org/#localbusiness',
-      name: 'Hi Tech Energy',
-      url: 'https://www.hitechenergy.org/',
-      description:
-        'Looking for LPG gas pipeline installation in Coimbatore? Hi Tech Energy offers reliable and professional LPG pipeline installation service in Coimbatore for commercial and industrial requirements.',
-      telephone: COMPANY_INFO.phone,
-      email: COMPANY_INFO.email,
-      image:
-        'https://www.hitechenergy.org/images/gdrive/LOT_system_pipeline_WhatsApp_Image_2026-08-17_at_8_45_09_PM__1_.jpeg',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress:
-          'No-1/64, Papanayakan Palayam, near Rangammal Kovil, Nanjundapuram Post',
-        addressLocality: 'Coimbatore',
-        addressRegion: 'Tamil Nadu',
-        postalCode: '641108',
-        addressCountry: 'IN'
-      },
-      areaServed: {
-        '@type': 'City',
-        name: 'Coimbatore'
-      },
-      sameAs: Object.values(COMPANY_INFO.socialLinks)
-    },
-    {
-      '@type': 'Service',
-      '@id': 'https://www.hitechenergy.org/#service',
-      name: 'LPG Gas Pipeline Installation Service in Coimbatore',
-      serviceType: 'LPG Gas Pipeline Installation',
-      provider: {
-        '@id': 'https://www.hitechenergy.org/#localbusiness'
-      },
-      areaServed: {
-        '@type': 'City',
-        name: 'Coimbatore'
-      },
-      hasOfferCatalog: {
-        '@type': 'OfferCatalog',
-        name: 'Gas Pipeline Services',
-        itemListElement: [
-          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Domestic LPG Pipeline' } },
-          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial LPG Gas Pipeline' } },
-          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Industrial LPG Pipeline' } },
-          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'LPG Pipeline for Hotels & Restaurants' } },
-          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'LPG Pipeline for Institutions' } },
-          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Centralized LPG Gas Pipeline' } }
-        ]
-      }
-    }
-  ]
-};
-
 function ViewportLazyLocations() {
   const [isVisible, setIsVisible] = React.useState(false);
   const containerRef = React.useRef(null);
@@ -104,8 +47,7 @@ export default function Home() {
   useSEO({
     title: 'LPG Gas Pipeline Installation Service in Coimbatore',
     description: 'Looking for LPG gas pipeline installation in Coimbatore? Hi Tech Energy offers reliable and professional LPG pipeline installation service in Coimbatore for commercial and industrial requirements.',
-    canonicalUrl: 'https://www.hitechenergy.org/',
-    schema: HOME_SCHEMA
+    canonicalUrl: 'https://www.hitechenergy.org/'
   });
 
   // Parallax hook references for key background & showcase elements

@@ -3,6 +3,7 @@ import { useParams, useLocation, Link } from 'react-router-dom';
 import { getBlogPostBySlug } from '../data/blogData';
 import { useSEO } from '../hooks/useSEO';
 import { OFFICE_LOCATIONS } from '../data/hitechData';
+import BlogContactForm from '../components/blog/BlogContactForm';
 
 const LotVsVotArticle = lazy(() => import('../components/blog/LotVsVotArticle'));
 const DomesticArticle = lazy(() => import('../components/blog/DomesticArticle'));
@@ -494,6 +495,9 @@ export default function BlogPost() {
                 </div>
               </section>
             )}
+
+            {/* Blog Contact Callback Form */}
+            <BlogContactForm key={currentSlug} blogTitle={post.title} />
 
             {/* Internal Links & Related Services */}
             <section className="pt-8 border-t border-gray-100 space-y-4">
