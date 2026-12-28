@@ -881,6 +881,13 @@ export const VALUABLE_CUSTOMERS = [
     logo: "/images/optimized/customer_anandhaas.webp",
     category: "Premium Sweets & Restaurants",
     highlight: "Continuous High-Efficiency Food Processing LPG Manifold"
+  },
+  {
+    id: 6,
+    name: "IndianOil",
+    logo: "/images/optimized/customer_indianoil.webp",
+    category: "Energy & LPG Infrastructure",
+    highlight: "Commercial & Industrial LPG Pipeline & Manifold Systems"
   }
 ];
 
